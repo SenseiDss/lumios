@@ -40,8 +40,8 @@ It offers a dynamic desktop experience with offline functionality, themes, plugi
 
 ## Downloading
 
-Lumi OS can be run locally, so click on this [link](https://raw.githubusercontent.com/LuminesenceProject/LumiOS/main/old/LumiOS.v14.html) in order to download the file. It can also be downloaded as an about:blank page.
-- Can I run Lumi OS off of my chromebook?
+Lumi OS can be run locally; click this [link](https://raw.githubusercontent.com/LuminesenceProject/LumiOS/main/old/LumiOS.v14.html) to download the file. It can also be opened as an about:blank page.
+- Can I run Lumi OS on my Chromebook?
 	> Yes, Lumi OS can be run from local files.
 - How do I know when to update my file?
 	> There will be a popup notifying the user of an update.
@@ -88,7 +88,7 @@ npm run build
 
 ## 🤝 Contributing
 
-Lumi OS os now **open-source**!  
+Lumi OS is now **open-source**!  
 Games have moved to a separate repository: [lumi-games](https://github.com/LuminesenceProject/lumi-games)
 
 > 📝 When adding games, please ensure you include an **image preview**.
